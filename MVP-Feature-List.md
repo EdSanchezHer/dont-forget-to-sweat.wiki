@@ -7,7 +7,8 @@ DON'T FORGET THE SWEAT!
         * Logged in users are directed to their profile page which displays their recently completed and upcoming.
         * Show workouts (possibly user submitted) or preset templates
 
-2) Hosting on Heroku
+2) Hosting on Heroku:
+        * 
 
 3) Set daily routines:
         * Create your own custom routine
@@ -16,6 +17,6 @@ DON'T FORGET THE SWEAT!
         * Categorized Routines for specific Goals 
 
 4) Individual exercises categorized:
-        * by body part
-        * by sport
-        * by goal
+        * By body part
+        * By sport
+        * By goal

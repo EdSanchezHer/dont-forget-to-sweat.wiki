@@ -1,1 +1,1 @@
-Welcome to the dont-forget-to-sweat wiki!
+* Welcome to the dont-forget-to-sweat wiki!

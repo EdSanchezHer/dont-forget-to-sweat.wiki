@@ -8,7 +8,7 @@ DON'T FORGET THE SWEAT!
         * Show workouts (possibly user submitted) or preset templates.
 
 2) Hosting on Heroku:
-        * jkbn
+  * jkbn
 
 3) Set daily routines:
         * Create your own custom routine

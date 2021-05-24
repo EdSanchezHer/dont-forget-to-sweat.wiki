@@ -11,7 +11,7 @@ DON'T FORGET THE SWEAT!
   * jkbn
 
 3) Set daily routines:
-        * Create your own custom routine
+* Create your own custom routine
         * Save Previous
         * Choose from predetermined routines
         * Categorized Routines for specific Goals 

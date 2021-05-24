@@ -9,13 +9,13 @@ DON'T FORGET THE SWEAT!
 
 2) Hosting on Heroku
 
-3) Set daily routines
+3) Set daily routines:
         * Create your own custom routine
         * Save Previous
         * Choose from predetermined routines
         * Categorized Routines for specific Goals 
 
-4) Individual exercises categorized
+4) Individual exercises categorized:
         * by body part
         * by sport
         * by goal

@@ -5,7 +5,7 @@ DON'T FORGET THE SWEAT!
         * Users can sign up, log in, and log out.
         * Users can use a demo log in to try the site.
         * Logged in users are directed to their profile page which displays their recently completed and upcoming.
-        * Show workouts (possibly user submitted) or preset templates
+        * Show workouts (possibly user submitted) or preset templates.
 
 2) Hosting on Heroku:
         * 

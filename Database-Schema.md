@@ -1,1 +1,1 @@
-f
+![Database Schema](https://github.com/EdSanchezHer/dont-forget-to-sweat/blob/main/images/db/schema.PNG?raw=true)

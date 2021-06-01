@@ -2,4 +2,4 @@
 
 ### [Feature List](wiki/MVP-Feature-List)
 ***
-### [User Stories](wiki/MVP-Feature-List)
+### [User Stories](wiki/User-stories)

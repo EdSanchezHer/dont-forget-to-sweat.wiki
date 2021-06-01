@@ -1,4 +1,4 @@
-# DON'T FORGET THE SWEAT!
+# DON'T FORGET TO SWEAT!
 
 
 1) Login/Security/Authentication:

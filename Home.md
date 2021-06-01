@@ -3,3 +3,5 @@
 ### [Feature List](wiki/MVP-Feature-List)
 ***
 ### [User Stories](wiki/User-stories)
+***
+### [Database Schema](wiki/User-stories)
